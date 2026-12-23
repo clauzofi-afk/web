@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clau de la Torre · RRHH + IA</title>
+<meta name="description" content="Psicóloga y Máster en Transformación Digital. Menos horas operativas, más gestión humana. Herramientas gratis de IA para RRHH.">
+<meta property="og:title" content="Clau de la Torre · RRHH + IA">
+<meta property="og:description" content="Menos horas operativas, más gestión humana.">
+<meta property="og:image" content="clau-hero.jpg">
+<meta name="theme-color" content="#7a1734">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&amp;family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none !important}body{margin:0;background:#efe6da}a{color:#7a1734}a:hover{color:#4f0e21}
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+@keyframes aterriza{0%{opacity:0;transform:translateY(-70px) rotate(-6deg) scale(.92)}60%{opacity:1;transform:translateY(8px) rotate(1.5deg)}80%{transform:translateY(-3px) rotate(-.5deg)}100%{opacity:1;transform:none}}
+@keyframes sella{0%{opacity:0;transform:scale(3) rotate(-30deg)}70%{opacity:1;transform:scale(.9) rotate(-12deg)}100%{opacity:1;transform:scale(1) rotate(-12deg)}}
+@keyframes viaja{0%{left:0}100%{left:calc(100% - 18px)}}
+@keyframes desliza{to{transform:translateX(-50%)}}@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes flota{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-10px) rotate(var(--r,0deg))}}
+@keyframes brillo{0%,55%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+@keyframes llena{from{width:0}}@keyframes sube{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes entraL{from{opacity:0;transform:translateX(-70px) rotate(-3deg)}to{opacity:1;transform:none}}@keyframes entraR{from{opacity:0;transform:translateX(70px) rotate(3deg)}to{opacity:1;transform:none}}
+@keyframes late{0%{box-shadow:0 0 0 0 rgba(199,215,132,.9)}100%{box-shadow:0 0 0 12px rgba(199,215,132,0)}}
+@keyframes c12{to{--n:12}}@keyframes c3{to{--n:3}}@keyframes c30{to{--n:30}}@keyframes barra{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.num{counter-reset:n var(--n)}.num::after{content:counter(n)}
+.lift{transition:transform .25s ease,box-shadow .25s ease}.lift:hover{transform:translateY(-5px) rotate(-.6deg);box-shadow:0 18px 36px rgba(43,26,32,.22)}
+.shine{position:relative;overflow:hidden}.shine::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);animation:brillo 3.2s ease-in-out infinite}
+.prog{position:fixed;top:0;left:0;right:0;height:5px;background:#c7d784;transform-origin:left;z-index:9;transform:scaleX(0)}
+@supports (animation-timeline: view()){.rv,.rl,.rr{animation-timing-function:linear;animation-fill-mode:both;animation-timeline:view();animation-range:entry 5% cover 35%}.rv{animation-name:sube}.rl{animation-name:entraL}.rr{animation-name:entraR}.prog{animation:barra linear both;animation-timeline:scroll()}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #efe6da; font-family: Inter, system-ui, sans-serif; color: #2b1a20; position: relative; overflow: hidden">
+<div class="prog" aria-hidden="true"></div>
+
+<header style="position: relative; background: #7a1734; padding: 22px 20px 70px; overflow: hidden">
+<svg aria-hidden="true" width="260" height="260" viewBox="0 0 100 100" style="position: absolute; right: -70px; top: 40px; animation: gira 30s linear infinite"><path d="M50 4 L61 39 L96 50 L61 61 L50 96 L39 61 L4 50 L39 39 Z" fill="none" stroke="#da849b" stroke-width="1.2" opacity=".55"></path></svg>
+<svg aria-hidden="true" width="180" height="180" viewBox="0 0 100 100" style="position: absolute; left: -60px; bottom: 90px; animation: gira 40s linear infinite reverse"><path d="M50 4 L61 39 L96 50 L61 61 L50 96 L39 61 L4 50 L39 39 Z" fill="none" stroke="#da849b" stroke-width="1.2" opacity=".4"></path></svg>
+<div style="position: relative; max-width: 460px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; color: #ffffff">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; line-height: 1; letter-spacing: .02em">CLAU DE<br>LA TORRE <span style="color: #c7d784; display: inline-block; animation: gira 6s linear infinite">✦</span></span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #f3e7ea">@CLAUDELATORREJ</span>
+</div>
+
+<div style="position: relative; max-width: 380px; margin: 26px auto 0; animation: aterriza 1.4s cubic-bezier(.2,.8,.3,1) both">
+<div style="position: relative; border-radius: 26px 26px 0 0; overflow: hidden; border: 6px solid #f6efe6; border-bottom: 0">
+<img src="clau-hero.jpg" alt="Clau de la Torre" style="display: block; width: 100%; height: 400px; object-fit: cover; object-position: center 20%">
+<span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 18px 14px; background: linear-gradient(transparent, rgba(43,26,32,.75)); color: #ffffff; font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .2em">FOTOCHECK · GESTIÓN HUMANA</span>
+</div>
+<div style="position: relative; background: #f6efe6; border-radius: 0 0 26px 26px; padding: 20px 22px 18px; box-shadow: 0 26px 50px rgba(0,0,0,.3)">
+<span aria-hidden="true" style="position: absolute; left: -14px; top: -14px; width: 28px; height: 28px; border-radius: 50%; background: #7a1734"></span>
+<span aria-hidden="true" style="position: absolute; right: -14px; top: -14px; width: 28px; height: 28px; border-radius: 50%; background: #7a1734"></span>
+<span aria-hidden="true" style="position: absolute; left: 18px; right: 18px; top: 0; border-top: 2px dashed #da849b"></span>
+<span aria-hidden="true" style="position: absolute; right: 12px; top: -118px; z-index: 3; border: 3px solid #7a1734; color: #7a1734; background: rgba(246,239,230,.92); border-radius: 10px; padding: 6px 12px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: .08em; animation: sella .7s 1.6s cubic-bezier(.3,1.6,.5,1) both">100% HUMANO</span>
+<div style="display: flex; align-items: flex-end; gap: 10px">
+<div style="flex: 0 0 auto"><p style="margin: 0; font-size: 10px; font-weight: 700; letter-spacing: .16em; color: #6b5960">DE</p><p style="margin: 2px 0 0; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 20px; line-height: 1.1">horas<br>operativas</p></div>
+<div aria-hidden="true" style="flex: 1; position: relative; height: 18px; margin-bottom: 10px; border-top: 2px dotted #da849b; top: 9px">
+<span style="position: absolute; top: -12px; left: 0; color: #7a1734; font-size: 18px; animation: viaja 2.6s 1.4s ease-in-out infinite alternate">✦</span>
+</div>
+<div style="flex: 0 0 auto; text-align: right"><p style="margin: 0; font-size: 10px; font-weight: 700; letter-spacing: .16em; color: #6b5960">A</p><p style="margin: 2px 0 0; font-family: 'Playfair Display', serif; font-style: italic; font-weight: 600; font-size: 22px; line-height: 1.1; color: #7a1734">gestión<br>humana</p></div>
+</div>
+<div style="height: 1px; background: #e4dac6; margin: 16px 0 12px"></div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<div><p style="margin: 0; font-size: 10px; font-weight: 700; letter-spacing: .14em; color: #6b5960">ÁREA</p><p style="margin: 3px 0 0; font-weight: 600; font-size: 15px">RRHH + IA</p></div>
+<div style="text-align: center"><p style="margin: 0; font-size: 10px; font-weight: 700; letter-spacing: .14em; color: #6b5960">EXPERIENCIA</p><p style="margin: 3px 0 0; font-weight: 600; font-size: 15px">+12 años</p></div>
+<div style="text-align: right"><p style="margin: 0; font-size: 10px; font-weight: 700; letter-spacing: .14em; color: #6b5960">ESTADO</p><p style="margin: 3px 0 0; font-weight: 600; font-size: 15px; display: flex; justify-content: flex-end; align-items: center; gap: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #8aa13a; animation: late 1.6s infinite"></span>creando</p></div>
+</div>
+<div aria-hidden="true" style="height: 36px; margin-top: 14px; background: repeating-linear-gradient(90deg, #2b1a20 0 2px, transparent 2px 4px, #2b1a20 4px 7px, transparent 7px 9px, #2b1a20 9px 10px, transparent 10px 13px)"></div>
+</div>
+</div>
+</header>
+
+<div style="position: relative; margin: -34px -20px 0; transform: rotate(-3deg); background: #c7d784; padding: 12px 0; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,.12); z-index: 2">
+<div style="display: flex; width: max-content; animation: desliza 20s linear infinite; font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: .1em; color: #7a1734; white-space: nowrap">
+<span style="padding-right: 24px">PSICÓLOGA ★ RRHH + IA ★ AUTOMATIZAR PARA HUMANIZAR ★ +12 AÑOS EN RRHH ★ HERRAMIENTAS PROPIAS ★</span>
+<span style="padding-right: 24px">PSICÓLOGA ★ RRHH + IA ★ AUTOMATIZAR PARA HUMANIZAR ★ +12 AÑOS EN RRHH ★ HERRAMIENTAS PROPIAS ★</span>
+</div>
+</div>
+
+<main style="position: relative; max-width: 460px; margin: 0 auto; padding: 48px 20px 96px; display: flex; flex-direction: column; gap: 44px">
+
+<section style="display: flex; flex-direction: column; gap: 14px">
+<p class="rl" style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #7a1734">HOLA, SOY</p>
+<h1 class="rl" style="margin: 0; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 46px; line-height: 1">Clau <span style="font-style: italic; font-weight: 600; color: #7a1734">de la Torre</span></h1>
+<p class="rv" style="margin: 0; font-size: 16px; line-height: 1.55; color: #4a3a40">Psicóloga y Máster en Transformación Digital. Construyo con IA las herramientas que enseño, para que <strong style="color: #2b1a20">RRHH deje la carga operativa y vuelva a lo estratégico</strong>.</p>
+<div class="rv" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 4px">
+<div class="lift" style="background: #ffffff; border-radius: 18px; padding: 16px 8px; text-align: center"><p style="margin: 0; font-family: 'Playfair Display', serif; font-size: 34px; font-weight: 700; color: #7a1734">+<span class="num" style="animation: c12 2s 1.2s ease-out forwards"></span></p><p style="margin: 2px 0 0; font-size: 12px; line-height: 1.3; color: #4a3a40">años en RRHH</p></div>
+<div class="lift" style="background: #ffffff; border-radius: 18px; padding: 16px 8px; text-align: center"><p style="margin: 0; font-family: 'Playfair Display', serif; font-size: 34px; font-weight: 700; color: #7a1734"><span class="num" style="animation: c3 1.4s 1.4s ease-out forwards"></span></p><p style="margin: 2px 0 0; font-size: 12px; line-height: 1.3; color: #4a3a40">sectores: legal, financiero y consultoría</p></div>
+<div class="lift" style="background: #ffffff; border-radius: 18px; padding: 16px 8px; text-align: center"><p style="margin: 0; font-family: 'Playfair Display', serif; font-size: 34px; font-weight: 700; color: #7a1734"><span class="num" style="animation: c30 2s 1.6s ease-out forwards"></span><span style="font-size: 15px"> min</span></p><p style="margin: 2px 0 0; font-size: 12px; line-height: 1.3; color: #4a3a40">para armar tu portal interno</p></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 class="rl" style="margin: 0; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 34px; line-height: 1.05">Mi regalo <span style="font-style: italic; font-weight: 600; color: #7a1734">para ti</span></h2>
+<a class="lift rv" href="https://encaja-teal.vercel.app" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 14px; background: #2b1a20; color: #ffffff; border-radius: 28px; padding: 22px; text-decoration: none">
+<span style="align-self: flex-start; background: #c7d784; color: #2b1a20; border-radius: 999px; padding: 5px 12px; font-size: 11px; font-weight: 700; letter-spacing: .12em">GRATIS</span>
+<span style="position: relative; display: block; background: #f6efe6; color: #2b1a20; border-radius: 18px; padding: 16px 16px 18px; transform: rotate(-1.5deg)">
+<span style="display: block; font-size: 10px; font-weight: 700; letter-spacing: .16em; color: #6b5960">TU CV FRENTE A LA OFERTA</span>
+<span style="display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 12px; font-weight: 600"><span style="width: 92px">Experiencia</span><span style="flex: 1; height: 10px; border-radius: 99px; background: #e4dac6; overflow: hidden"><span style="display: block; height: 100%; width: 85%; background: #8aa13a; border-radius: 99px; animation: llena 1.6s 1.8s ease-out both"></span></span></span>
+<span style="display: flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 12px; font-weight: 600"><span style="width: 92px">Habilidades</span><span style="flex: 1; height: 10px; border-radius: 99px; background: #e4dac6; overflow: hidden"><span style="display: block; height: 100%; width: 62%; background: #da849b; border-radius: 99px; animation: llena 1.6s 2.1s ease-out both"></span></span></span>
+<span style="display: flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 12px; font-weight: 600"><span style="width: 92px">Palabras clave</span><span style="flex: 1; height: 10px; border-radius: 99px; background: #e4dac6; overflow: hidden"><span style="display: block; height: 100%; width: 38%; background: #7a1734; border-radius: 99px; animation: llena 1.6s 2.4s ease-out both"></span></span></span>
+<span style="position: absolute; right: 12px; bottom: -14px; border: 3px solid #7a1734; color: #7a1734; background: rgba(246,239,230,.95); border-radius: 8px; padding: 4px 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: .08em; animation: sella .6s 3s cubic-bezier(.3,1.6,.5,1) both">AJUSTA ESTO</span>
+</span>
+<span style="margin-top: 6px; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 34px; line-height: 1">Talent<span style="font-style: italic; font-weight: 600; color: #c7d784">Scope</span></span>
+<span style="font-size: 15px; line-height: 1.55; color: #e4dac6">Pones tu CV y la oferta, y te dice qué tan compatible eres con el puesto y qué ajustar antes de postular.</span>
+<span class="shine" style="display: block; text-align: center; background: #c7d784; color: #2b1a20; border-radius: 999px; padding: 15px; font-size: 16px; font-weight: 700">Probarla gratis →</span>
+</a>
+</section>
+
+<a class="lift rv" href="manual-portal-interno-clau-de-la-torre.pdf" download="Manual Portal interno - Clau de la Torre.pdf" style="display: flex; flex-direction: column; gap: 12px; background: #7a1734; color: #ffffff; border-radius: 28px; padding: 0 22px 24px; text-decoration: none; overflow: hidden">
+<span style="position: relative; display: block; height: 190px; margin: 0 -22px 6px; background: #8f2443">
+<img src="manual-portada.jpg" alt="Portada del manual Tu portal interno sin programar" style="position: absolute; left: 26px; top: 22px; width: 150px; border-radius: 8px; box-shadow: 0 12px 24px rgba(0,0,0,.3); --r: -7deg; animation: flota 5s ease-in-out infinite">
+<img src="manual-interior.jpg" alt="Página interior del manual" style="position: absolute; right: 26px; top: 34px; width: 150px; border-radius: 8px; box-shadow: 0 12px 24px rgba(0,0,0,.3); --r: 6deg; animation: flota 5.6s .8s ease-in-out infinite">
+</span>
+<span style="align-self: flex-start; background: #f6efe6; color: #7a1734; border-radius: 999px; padding: 5px 12px; font-size: 11px; font-weight: 700; letter-spacing: .12em">TAMBIÉN GRATIS</span>
+<span style="font-family: 'Playfair Display', serif; font-weight: 700; font-size: 32px; line-height: 1.05">Tu portal interno <span style="font-style: italic; font-weight: 600; color: #f3c7d2">sin programar</span></span>
+<span style="font-size: 15px; line-height: 1.55; color: #f3e7ea">Manual paso a paso para armar en 30 minutos el portal de comunicación interna de tu empresa, con tu logo y tus colores. Noticias, tarjetas de gracias, buzón anónimo y un reporte cada 15 días, midiendo sin vigilar.</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 700; color: #c7d784">Descargar el manual (PDF) ↓</span>
+</a>
+
+<a id="tracker-descarga" class="lift rv" href="tracker-busqueda-laboral-clau-de-la-torre.xlsx" download="Tracker de busqueda laboral - Clau de la Torre.xlsx" style="display: flex; flex-direction: column; gap: 12px; background: #c7d784; color: #2b1a20; border-radius: 28px; padding: 22px 22px 24px; text-decoration: none; overflow: hidden">
+<span style="align-self: flex-start; background: #2b1a20; color: #c7d784; border-radius: 999px; padding: 5px 12px; font-size: 11px; font-weight: 700; letter-spacing: .12em">NUEVO · GRATIS</span>
+<span style="font-family: 'Playfair Display', serif; font-weight: 700; font-size: 32px; line-height: 1.05">Tu tracker de <span style="font-style: italic; font-weight: 600; color: #7a1734">búsqueda laboral</span></span>
+<span style="font-size: 15px; line-height: 1.55; color: #2b1a20">Para ordenar tu búsqueda con datos. Conversaciones, procesos, empresas objetivo y alertas de seguimiento. Incluye el paso a paso para usarlo con tu IA.</span>
+<span class="shine" style="display: block; text-align: center; background: #7a1734; color: #ffffff; border-radius: 999px; padding: 15px; font-size: 16px; font-weight: 700">Descargar el tracker (Excel) ↓</span>
+</a>
+
+<a id="checklist" class="lift rv" href="checklist-automatizo-o-no.pdf" download="Checklist Automatizo o no - Clau de la Torre.pdf" style="display: flex; flex-direction: column; gap: 12px; background: #da849b; color: #2b1a20; border-radius: 28px; padding: 22px 22px 24px; text-decoration: none; overflow: hidden">
+<span style="align-self: flex-start; background: #2b1a20; color: #ffffff; border-radius: 999px; padding: 5px 12px; font-size: 11px; font-weight: 700; letter-spacing: .12em">NUEVO · GRATIS</span>
+<span style="font-family: 'Playfair Display', serif; font-weight: 700; font-size: 32px; line-height: 1.05">¿Automatizo <span style="font-style: italic; font-weight: 600; color: #7a1734">o no?</span></span>
+<span style="font-size: 15px; line-height: 1.55; color: #2b1a20">El checklist de mi video para decidir qué tareas de RRHH delegarle a la IA y cuáles no.</span>
+<span class="shine" style="display: block; text-align: center; background: #7a1734; color: #ffffff; border-radius: 999px; padding: 15px; font-size: 16px; font-weight: 700">Descargar el checklist (PDF) ↓</span>
+</a>
+
+<section style="display: flex; flex-direction: column; gap: 14px">
+<p class="rr" style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #7a1734">DE QUÉ HABLO</p>
+<h2 class="rr" style="margin: 0; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 34px; line-height: 1.05">Mis <span style="font-style: italic; font-weight: 600; color: #7a1734">territorios</span></h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<div class="lift rl" style="background: #7a1734; color: #ffffff; border-radius: 20px; padding: 16px; min-height: 120px; display: flex; flex-direction: column; justify-content: space-between"><span aria-hidden="true" style="font-size: 24px; display: inline-block; align-self: flex-start; animation: gira 10s linear infinite">⚙</span><span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; line-height: 1.15">Optimiza tu área con IA</span></div>
+<div class="lift rr" style="background: #c7d784; color: #2b1a20; border-radius: 20px; padding: 16px; min-height: 120px; display: flex; flex-direction: column; justify-content: space-between"><span aria-hidden="true" style="font-size: 24px; display: inline-block; align-self: flex-start; animation: flota 3s ease-in-out infinite">✎</span><span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; line-height: 1.15">Herramientas listas para usar</span></div>
+<div class="lift rl" style="background: #ffffff; color: #2b1a20; border-radius: 20px; padding: 16px; min-height: 120px; display: flex; flex-direction: column; justify-content: space-between"><span aria-hidden="true" style="font-size: 24px; display: inline-block; align-self: flex-start; animation: flota 3.6s .4s ease-in-out infinite">◎</span><span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; line-height: 1.15">Lo que nadie te dice del mercado laboral</span></div>
+<div class="lift rr" style="background: #da849b; color: #2b1a20; border-radius: 20px; padding: 16px; min-height: 120px; display: flex; flex-direction: column; justify-content: space-between"><span aria-hidden="true" style="font-size: 24px; display: inline-block; align-self: flex-start; animation: gira 6s linear infinite">✦</span><span style="font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; line-height: 1.15">Bienestar y mirada humana</span></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<p class="rl" style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #7a1734; display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #8aa13a; animation: late 1.6s infinite"></span>CADA SEMANA EN LINKEDIN</p>
+<h2 class="rl" style="margin: 0; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 34px; line-height: 1.05">Modo <span style="font-style: italic; font-weight: 600; color: #7a1734">ClaudIA</span></h2>
+<p class="rl" style="margin: 0; font-size: 15px; line-height: 1.5; color: #4a3a40">Lo que construyo con IA para RRHH: automatizaciones, prompts y manuales paso a paso.</p>
+<div id="li-lista" style="display: flex; flex-direction: column; gap: 12px">
+<a class="lift rr" href="https://lnkd.in/p/evR925MC" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; background: #ffffff; border-radius: 18px; padding: 14px 16px; text-decoration: none; color: #2b1a20"><span style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 32px; color: #da849b">1</span><span style="flex: 1; font-size: 15px; font-weight: 500">5 trucos para empezar a usar IA con propósito</span><span style="color: #7a1734">↗</span></a>
+<a class="lift rl" href="https://lnkd.in/p/e8sjHXUD" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; background: #ffffff; border-radius: 18px; padding: 14px 16px; text-decoration: none; color: #2b1a20"><span style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 32px; color: #da849b">2</span><span style="flex: 1; font-size: 15px; font-weight: 500">Modo ClaudIA activado · ¿cómo unimos IA + RRHH + FEN?</span><span style="color: #7a1734">↗</span></a>
+<a class="lift rr" href="https://lnkd.in/p/eS8ueiT6" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; background: #ffffff; border-radius: 18px; padding: 14px 16px; text-decoration: none; color: #2b1a20"><span style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 32px; color: #da849b">3</span><span style="flex: 1; font-size: 15px; font-weight: 500">Así nace ClaudIA, mi espacio para compartir lo que construyo con IA para RRHH</span><span style="color: #7a1734">↗</span></a>
+</div>
+</section>
+
+<section id="yt-seccion" hidden style="display: flex; flex-direction: column; gap: 12px">
+<p class="rr" style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #7a1734; display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #8aa13a; animation: late 1.6s infinite"></span>LO ÚLTIMO EN YOUTUBE</p>
+<h2 class="rr" style="margin: 0; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 34px; line-height: 1.05">En <span style="font-style: italic; font-weight: 600; color: #7a1734">video</span></h2>
+<div id="yt-lista" style="display: flex; flex-direction: column; gap: 12px"></div>
+</section>
+
+<section id="ig-seccion" hidden style="display: flex; flex-direction: column; gap: 12px">
+<p class="rl" style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #7a1734">RECIÉN PUBLICADO</p>
+<h2 class="rl" style="margin: 0; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 34px; line-height: 1.05">En <span style="font-style: italic; font-weight: 600; color: #7a1734">Instagram</span></h2>
+<div id="ig-lista" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px"></div>
+</section>
+
+<section class="rv" style="background: #ffffff; border-radius: 28px; padding: 26px 22px; display: flex; flex-direction: column; gap: 12px; position: relative; overflow: hidden">
+<span aria-hidden="true" style="position: absolute; right: 14px; top: -24px; font-family: 'Playfair Display', serif; font-size: 140px; color: #f3e7ea; line-height: 1">“</span>
+<p style="position: relative; margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #7a1734">MI PROPÓSITO</p>
+<p style="position: relative; margin: 0; font-family: 'Playfair Display', serif; font-style: italic; font-weight: 500; font-size: 25px; line-height: 1.3">La tecnología no reemplaza lo humano: le devuelve el tiempo para ejercerlo.</p>
+<p style="position: relative; margin: 0; font-size: 14px; line-height: 1.55; color: #4a3a40">12 años en RRHH con perfil gerencial, en firmas internacionales de los sectores legal, financiero y de consultoría. Docente de posgrado en la Universidad Ricardo Palma y jurado de tesis.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<div class="rv" style="position: relative; border-radius: 28px; overflow: hidden">
+<img src="clau-telefono.jpg" alt="Clau de la Torre al teléfono en su escritorio" style="display: block; width: 100%; height: 340px; object-fit: cover; object-position: center 18%">
+<span style="position: absolute; left: 14px; bottom: 14px; background: #c7d784; color: #2b1a20; border-radius: 999px; padding: 8px 14px; font-size: 13px; font-weight: 700; --r: -4deg; animation: flota 3s ease-in-out infinite">te escucho ✦</span>
+</div>
+<p style="margin: 12px 0 0; font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #7a1734">HABLEMOS</p>
+<h2 style="margin: 0; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 34px; line-height: 1.05">Sigamos <span style="font-style: italic; font-weight: 600; color: #7a1734">conversando</span></h2>
+<a class="lift" href="https://www.linkedin.com/in/claudiadelatorrejeri" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; background: #f6efe6; border-radius: 20px; padding: 14px; text-decoration: none; color: #2b1a20">
+<span aria-hidden="true" style="flex: 0 0 auto; width: 48px; height: 48px; border-radius: 14px; background: #7a1734; color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">in</span>
+<span style="flex: 1; display: flex; flex-direction: column"><span style="font-weight: 600; font-size: 16px">Conecta en LinkedIn</span><span style="font-size: 13px; color: #6b5960">ClaudIA, cada semana</span></span>
+<span class="shine" style="background: #7a1734; color: #ffffff; border-radius: 999px; padding: 9px 16px; font-size: 14px; font-weight: 600">Conectar</span>
+</a>
+<a class="lift" href="https://www.youtube.com/@claudiadelatorrejeri" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; background: #f6efe6; border-radius: 20px; padding: 14px; text-decoration: none; color: #2b1a20">
+<span aria-hidden="true" style="flex: 0 0 auto; width: 48px; height: 48px; border-radius: 14px; background: #2b1a20; display: flex; align-items: center; justify-content: center; animation: late 1.8s infinite"><svg width="20" height="20" viewBox="0 0 24 24" fill="#c7d784"><path d="M8 5v14l11-7z"></path></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column"><span style="font-weight: 600; font-size: 16px">Mira mis videos</span><span style="font-size: 13px; color: #6b5960">Procesos reales de RRHH con IA</span></span>
+<span style="background: #2b1a20; color: #ffffff; border-radius: 999px; padding: 9px 16px; font-size: 14px; font-weight: 600">Ver</span>
+</a>
+<a class="lift" href="https://www.instagram.com/claudelatorrej" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 14px; background: #f6efe6; border-radius: 20px; padding: 14px; text-decoration: none; color: #2b1a20">
+<span aria-hidden="true" style="flex: 0 0 auto; width: 48px; height: 48px; border-radius: 14px; background: #da849b; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2b1a20" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="#2b1a20"></circle></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column"><span style="font-weight: 600; font-size: 16px">Sígueme en Instagram</span><span style="font-size: 13px; color: #6b5960">@claudelatorrej</span></span>
+<span style="background: #7a1734; color: #ffffff; border-radius: 999px; padding: 9px 16px; font-size: 14px; font-weight: 600">Seguir</span>
+</a>
+</section>
+
+<footer style="border-top: 2px dashed #d3c3b1; padding-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap">
+<span style="font-size: 13px; font-weight: 600; color: #7a1734">✦ Clau de la Torre</span>
+<span style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 15px; color: #7a1734">automatizar para humanizar</span>
+</footer>
+</main>
+</div>
+<script>
+// Ecosistema Clau: la página lee data/*.json, que se actualiza sola (YouTube a diario)
+// o con los agentes (Instagram semanal, LinkedIn con aprobación de Clau).
+(function () {
+  var C = { vino: '#7a1734', tinta: '#2b1a20', crema: '#f6efe6', rosa: '#da849b', verde: '#c7d784', gris: '#6b5960' };
+  function el(tag, estilo, hijos) {
+    var n = document.createElement(tag);
+    if (estilo) n.setAttribute('style', estilo);
+    (hijos || []).forEach(function (h) { n.appendChild(typeof h === 'string' ? document.createTextNode(h) : h); });
+    return n;
+  }
+  function enlace(url, estilo, hijos) {
+    var a = el('a', estilo, hijos);
+    if (/^https:\/\//.test(url)) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+    a.className = 'lift';
+    return a;
+  }
+  function leer(ruta) {
+    return fetch(ruta, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  }
+  function fecha(iso) {
+    try { return new Date(iso).toLocaleDateString('es-PE', { day: 'numeric', month: 'short' }); } catch (e) { return ''; }
+  }
+
+  // LinkedIn: destacados aprobados
+  leer('data/linkedin.json').then(function (d) {
+    if (!d || !d.destacados || !d.destacados.length) return;
+    var lista = document.getElementById('li-lista');
+    lista.textContent = '';
+    d.destacados.slice(0, 3).forEach(function (p, i) {
+      lista.appendChild(enlace(p.url, 'display: flex; align-items: center; gap: 14px; background: #ffffff; border-radius: 18px; padding: 14px 16px; text-decoration: none; color: ' + C.tinta, [
+        el('span', "font-family: 'Playfair Display', serif; font-style: italic; font-size: 32px; color: " + C.rosa, [String(i + 1)]),
+        el('span', 'flex: 1; font-size: 15px; font-weight: 500', [p.titulo]),
+        el('span', 'color: ' + C.vino, ['↗'])
+      ]));
+    });
+  });
+
+  // YouTube: último video grande + 2 más
+  leer('data/youtube.json').then(function (d) {
+    if (!d || !d.videos || !d.videos.length) return;
+    var lista = document.getElementById('yt-lista');
+    d.videos.slice(0, 3).forEach(function (v, i) {
+      var img = el('img', 'display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; ' + (i === 0 ? '' : 'width: 120px; flex: 0 0 auto; border-radius: 12px'));
+      img.src = v.miniatura; img.alt = ''; img.loading = 'lazy';
+      if (i === 0) {
+        lista.appendChild(enlace(v.url, 'display: block; background: ' + C.tinta + '; color: #fff; border-radius: 24px; overflow: hidden; text-decoration: none', [
+          img,
+          el('span', 'display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 18px', [
+            el('span', 'align-self: flex-start; background: ' + C.verde + '; color: ' + C.tinta + '; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 700; letter-spacing: .12em', ['NUEVO · ' + fecha(v.publicado)]),
+            el('span', "font-family: 'Playfair Display', serif; font-weight: 700; font-size: 21px; line-height: 1.2", [v.titulo]),
+            el('span', 'font-size: 14px; font-weight: 600; color: ' + C.verde, ['Ver ahora ▶'])
+          ])
+        ]));
+      } else {
+        lista.appendChild(enlace(v.url, 'display: flex; align-items: center; gap: 12px; background: #ffffff; border-radius: 18px; padding: 10px; text-decoration: none; color: ' + C.tinta, [
+          img,
+          el('span', 'flex: 1; font-size: 14px; font-weight: 500; line-height: 1.35', [v.titulo]),
+          el('span', 'color: ' + C.vino + '; padding-right: 6px', ['↗'])
+        ]));
+      }
+    });
+    document.getElementById('yt-seccion').hidden = false;
+  });
+
+  // Instagram: últimas 6 publicaciones
+  leer('data/instagram.json').then(function (d) {
+    if (!d || !d.publicaciones || !d.publicaciones.length) return;
+    var lista = document.getElementById('ig-lista');
+    d.publicaciones.slice(0, 6).forEach(function (p) {
+      var hijos = [];
+      if (p.imagen) {
+        var img = el('img', 'display: block; width: 100%; height: 100%; object-fit: cover');
+        img.src = p.imagen; img.alt = p.texto ? p.texto.slice(0, 80) : ''; img.loading = 'lazy';
+        hijos.push(img);
+      } else {
+        hijos.push(el('span', "display: flex; align-items: center; justify-content: center; height: 100%; padding: 8px; font-family: 'Playfair Display', serif; font-size: 13px; line-height: 1.25; text-align: center", [(p.texto || 'Ver post').slice(0, 70)]));
+      }
+      if (p.tipo === 'reel') hijos.push(el('span', 'position: absolute; right: 6px; top: 6px; color: #fff; font-size: 13px; text-shadow: 0 1px 3px rgba(0,0,0,.5)', ['▶']));
+      lista.appendChild(enlace(p.url, 'position: relative; display: block; aspect-ratio: 4/5; border-radius: 12px; overflow: hidden; background: ' + C.rosa + '; color: ' + C.tinta + '; text-decoration: none', hijos));
+    });
+    document.getElementById('ig-seccion').hidden = false;
+  });
+})();
+</script>
+</body>
+</html>

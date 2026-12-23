@@ -1,0 +1,36 @@
+name: Publicar web
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 11 * * *'   # todos los días, 6:17 a. m. hora de Lima
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer últimos videos de YouTube
+        continue-on-error: true
+        run: |
+          node scripts/actualizar-youtube.mjs
+          git config user.name "agente-web-clau"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/youtube.json
+          git diff --cached --quiet || (git commit -m "Actualiza videos de YouTube" && git push)
+      - name: Preparar archivos
+        run: mkdir _site && cp -r index.html .nojekyll *.jpg *.pdf *.xlsx data img _site/
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - id: deploy
+        uses: actions/deploy-pages@v4

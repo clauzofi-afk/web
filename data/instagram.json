@@ -1,0 +1,48 @@
+{
+  "actualizado": "2026-12-21T12:50:00Z",
+  "nota": "Lo actualiza el agente analista cada semana con las últimas publicaciones de @claudelatorrej. La cuenta tiene 6 publicaciones al 21/12/2026.",
+  "publicaciones": [
+    {
+      "url": "https://www.instagram.com/p/DhInb8HoZUA/",
+      "texto": "Nada te cuesta ser un líder cercano, generar buenas relaciones, escuchar a tu equipo, no hacer promesas que no…",
+      "tipo": "post",
+      "fecha": "2026-12-19",
+      "imagen": "img/ig/17922810318538316.jpg"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhDX-NPMR4_/",
+      "texto": "Cinco años reportando a comités directivos y esto nadie te lo explica así.",
+      "tipo": "reel",
+      "fecha": "2026-12-17",
+      "imagen": "img/ig/18198007267405058.jpg"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dg-RUlZlMv9/",
+      "texto": "3 cambios en tu LinkedIn que puedes hacer hoy, sin pagar nada y en menos de una hora.",
+      "tipo": "post",
+      "fecha": "2026-12-15",
+      "imagen": "img/ig/18362932876171401.jpg"
+    },
+    {
+      "url": "https://www.instagram.com/p/Dg2zVpZoY5z/",
+      "texto": "El silencio después de postular no habla de tu valor. Habla de un proceso que no ves.",
+      "tipo": "post",
+      "fecha": "2026-12-12",
+      "imagen": "img/ig/17870521905678269.jpg"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgxtGOexRe-/",
+      "texto": "¡Salió mi primer video! Te cuento 3 secretos que nadie te dice al buscar trabajo",
+      "tipo": "reel",
+      "fecha": "2026-12-10",
+      "imagen": "img/ig/18117447208871646.jpg"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DgsRJV6xMya/",
+      "texto": "¡Hoy lanzo mi canal de YouTube! Mi misión es ayudarte a automatizar las gestiones de tu área",
+      "tipo": "reel",
+      "fecha": "2026-12-08",
+      "imagen": "img/ig/18119951084108903.jpg"
+    }
+  ]
+}
